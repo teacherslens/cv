@@ -156,6 +156,13 @@ ul.bullets li::marker{color:var(--ring-stroke)}
   .job{grid-template-columns:1fr;gap:.35rem;padding:1.75rem 0}
 }
 
+/* evidence tags in the body */
+.tags-ev{display:inline-flex;gap:.25rem;margin-right:.5rem;vertical-align:.1em}
+.tag-ev{display:inline-flex;align-items:center;justify-content:center;min-width:1.25rem;height:1.25rem;padding:0 .3rem;border-radius:4px;background:var(--std);color:#fff;font:600 .72rem/1 var(--sans);text-decoration:none}
+.tag-ev:hover{filter:brightness(1.25);text-decoration:none}
+h3 .tags-ev{vertical-align:.2em}
+.ev-key{color:var(--muted);font-size:.95rem;margin:-1rem 0 2rem}
+.ev-key .tag-ev{vertical-align:.1em;margin:0 .15rem}
 /* evidence */
 .ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));gap:1.25rem;margin-top:2rem}
 .ev{display:flex;flex-direction:column;gap:.5rem;padding:1.2rem 1.35rem 1.15rem;border:1px solid var(--line);border-top:4px solid var(--std);border-radius:12px;background:var(--paper);color:var(--ink);text-decoration:none}
@@ -290,6 +297,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
 <section id="experience">
   <div class="wrap">
     <h2>Experience</h2>
+    <p class="ev-key">Tags like <span class="tag-ev" style="--std:#1E6626" aria-hidden="true">7</span> open the evidence for that work; the number is its PTC standard. All of it is under <a href="#evidence">Evidence by standard</a>.</p>
 
     <article class="job">
       <div class="years">2021 – present</div>
@@ -300,11 +308,11 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
         <h4>Learning Support Services, Case Manager, Grades 3–5</h4>
         <ul class="bullets">
           <li>Manage an annual caseload of approximately 26 students across two Upper Elementary grade levels, typically including 13 IEPs and 13 Accommodation Plans, coordinating individualized academic, executive functioning, behavioral, and social-emotional supports.</li>
-          <li>Use benchmark, diagnostic, and progress-monitoring data to establish baselines, set measurable goals, document growth, and adjust literacy, math, writing, and executive-function interventions across BOY, MOY, and EOY cycles, with an 80–85% rate of IEP goals met.</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a></span>Use benchmark, diagnostic, and progress-monitoring data to establish baselines, set measurable goals, document growth, and adjust literacy, math, writing, and executive-function interventions across BOY, MOY, and EOY cycles, with an 80–85% rate of IEP goals met.</li>
           <li>Guide and coach Inclusion Assistant Teachers, providing training, student-specific strategies, and ongoing consultation to support effective implementation of individualized plans.</li>
-          <li>Contribute to implementation and refinement of the Elementary Multi-Tiered System of Supports (MTSS), including referral processes, data analysis, progress monitoring, and Tier 2 and Tier 3 interventions, in Grades 4–5 (200 students).</li>
-          <li>Co-design and pilot WIN, the Elementary intervention block, using student data to create flexible groups and provide targeted literacy interventions while integrating Social Thinking, Speech Language Therapy, Occupational Therapy, and other specialized services, impacting 500 students.</li>
-          <li>Conduct and interpret academic assessments and deliver targeted literacy and mathematics interventions using IMSE Orton-Gillingham training and Bridges Mathematics.</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a><a class="tag-ev" href="evidence/standard-6-01-math-intervention.pdf" target="_blank" rel="noopener" style="--std:#93690D" title="Standard 6 evidence: Math Intervention (opens in a new tab)" aria-label="Standard 6 evidence: Math Intervention">6</a></span>Contribute to implementation and refinement of the Elementary Multi-Tiered System of Supports (MTSS), including referral processes, data analysis, progress monitoring, and Tier 2 and Tier 3 interventions, in Grades 4–5 (200 students).</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a></span>Co-design and pilot WIN, the Elementary intervention block, using student data to create flexible groups and provide targeted literacy interventions while integrating Social Thinking, Speech Language Therapy, Occupational Therapy, and other specialized services, impacting 500 students.</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-1-01-structured-literacy-step-by-step.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Structured Literacy, Step by Step (opens in a new tab)" aria-label="Standard 1 evidence: Structured Literacy, Step by Step">1</a><a class="tag-ev" href="evidence/standard-6-01-math-intervention.pdf" target="_blank" rel="noopener" style="--std:#93690D" title="Standard 6 evidence: Math Intervention (opens in a new tab)" aria-label="Standard 6 evidence: Math Intervention">6</a></span>Conduct and interpret academic assessments and deliver targeted literacy and mathematics interventions using IMSE Orton-Gillingham training and Bridges Mathematics.</li>
         </ul>
 
         <h4>Program development and professional learning</h4>
@@ -323,7 +331,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
         <h4>Schoolwide leadership and inclusion</h4>
         <ul class="bullets">
           <li>Selected to serve on the Head of School Advisory Council (2026–2027), contributing faculty perspectives to cross-divisional dialogue, collaborative problem-solving, and schoolwide decision-making.</li>
-          <li>Served for three years on the Diversity, Inclusion &amp; Belonging Task Force, contributing to discussions and policy development focused on inclusive practices, equity, and community belonging.</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-2-01-from-shared-language-to-school-policy.pdf" target="_blank" rel="noopener" style="--std:#A33E25" title="Standard 2 evidence: From Shared Language to School Policy (opens in a new tab)" aria-label="Standard 2 evidence: From Shared Language to School Policy">2</a></span>Served for three years on the Diversity, Inclusion &amp; Belonging Task Force, contributing to discussions and policy development focused on inclusive practices, equity, and community belonging.</li>
           <li>Co-developed Grade 5-to-Middle School transition and new-student intake processes, ensuring continuity through records review, student profiles, performance data, accommodations, and collaborative team handoffs.</li>
           <li>Co-created student profile slides translating evaluations, strengths, learning needs, accommodations, and effective strategies into actionable guidance that follows students across teachers, grades, and divisions.</li>
           <li>Led ongoing family collaboration around goals, progress, plans, evaluations, and transitions while building students’ understanding of their learning profiles and ability to communicate needs and advocate for support.</li>
@@ -441,18 +449,18 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
       <div>
         <h3>Instruction and assessment</h3>
         <ul class="plain">
-          <li>Differentiation and Universal Design for Learning</li>
-          <li>Structured literacy, IMSE Orton-Gillingham</li>
-          <li>Literacy and math intervention, Bridges Mathematics</li>
-          <li>DIBELS, mCLASS, Acadience, AIMSweb, FastBridge</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-1-01-structured-literacy-step-by-step.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Structured Literacy, Step by Step (opens in a new tab)" aria-label="Standard 1 evidence: Structured Literacy, Step by Step">1</a></span>Differentiation and Universal Design for Learning</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-1-01-structured-literacy-step-by-step.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Structured Literacy, Step by Step (opens in a new tab)" aria-label="Standard 1 evidence: Structured Literacy, Step by Step">1</a><a class="tag-ev" href="evidence/standard-1-02-five-lessons-on-camera.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Five Lessons on Camera (opens in a new tab)" aria-label="Standard 1 evidence: Five Lessons on Camera">1</a></span>Structured literacy, IMSE Orton-Gillingham</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a><a class="tag-ev" href="evidence/standard-6-01-math-intervention.pdf" target="_blank" rel="noopener" style="--std:#93690D" title="Standard 6 evidence: Math Intervention (opens in a new tab)" aria-label="Standard 6 evidence: Math Intervention">6</a></span>Literacy and math intervention, Bridges Mathematics</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a></span>DIBELS, mCLASS, Acadience, AIMSweb, FastBridge</li>
         </ul>
       </div>
       <div>
         <h3>MTSS and intervention</h3>
         <ul class="plain">
-          <li>Tier 1–3 intervention</li>
-          <li>Progress monitoring</li>
-          <li>Data-informed decision making</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a><a class="tag-ev" href="evidence/standard-6-01-math-intervention.pdf" target="_blank" rel="noopener" style="--std:#93690D" title="Standard 6 evidence: Math Intervention (opens in a new tab)" aria-label="Standard 6 evidence: Math Intervention">6</a></span>Tier 1–3 intervention</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a><a class="tag-ev" href="evidence/standard-1-02-five-lessons-on-camera.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Five Lessons on Camera (opens in a new tab)" aria-label="Standard 1 evidence: Five Lessons on Camera">1</a></span>Progress monitoring</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a></span>Data-informed decision making</li>
           <li>Student referral processes</li>
         </ul>
       </div>
@@ -462,7 +470,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
           <li>Multidisciplinary collaboration and family partnerships</li>
           <li>Professional learning and team facilitation</li>
           <li>Teacher leadership</li>
-          <li>Program development</li>
+          <li><span class="tags-ev"><a class="tag-ev" href="evidence/standard-7-01-the-win-block.pdf" target="_blank" rel="noopener" style="--std:#1E6626" title="Standard 7 evidence: The WIN Block (opens in a new tab)" aria-label="Standard 7 evidence: The WIN Block">7</a><a class="tag-ev" href="evidence/standard-6-01-math-intervention.pdf" target="_blank" rel="noopener" style="--std:#93690D" title="Standard 6 evidence: Math Intervention (opens in a new tab)" aria-label="Standard 6 evidence: Math Intervention">6</a></span>Program development</li>
         </ul>
       </div>
     </div>
@@ -470,7 +478,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
     <h2 style="margin-top:3.5rem">Selected professional learning</h2>
     <div class="cols">
       <div>
-        <h3>Structured literacy and intervention</h3>
+        <h3><span class="tags-ev"><a class="tag-ev" href="evidence/standard-9-01-learning-that-changed-my-practice.pdf" target="_blank" rel="noopener" style="--std:#5D402D" title="Standard 9 evidence: Learning That Changed My Practice (opens in a new tab)" aria-label="Standard 9 evidence: Learning That Changed My Practice">9</a></span>Structured literacy and intervention</h3>
         <ul class="plain">
           <li class="learn-item"><span>Encoding/Decoding Training</span><span class="yr">2024</span></li>
           <li class="learn-item"><span>Writing and Grammar Training</span><span class="yr">2024</span></li>
@@ -487,7 +495,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
           <li>Bridges Mathematics component</li>
           <li>Evidence-based math intervention</li>
         </ul>
-        <h3 style="margin-top:2rem">Inclusive and international education</h3>
+        <h3 style="margin-top:2rem"><span class="tags-ev"><a class="tag-ev" href="evidence/standard-9-01-learning-that-changed-my-practice.pdf" target="_blank" rel="noopener" style="--std:#5D402D" title="Standard 9 evidence: Learning That Changed My Practice (opens in a new tab)" aria-label="Standard 9 evidence: Learning That Changed My Practice">9</a></span>Inclusive and international education</h3>
         <ul class="plain">
           <li>Next Frontier Inclusion</li>
           <li>WIDA</li>
@@ -504,7 +512,7 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
     <ul class="edu">
       <li><span class="deg">Master of Arts in Educational Supervision, International Concentration</span><span class="inst">Western Carolina University</span><span class="yr">2011 – 2013</span></li>
       <li><span class="deg">Special Educator Certificate, Inclusive Education Professional Learning Program</span><span class="inst">University of Kentucky, College of Education</span><span class="yr">2014 – 2015</span></li>
-      <li><span class="deg">Teacher Training Program Certificate</span><span class="inst">Moreland University</span><span class="yr">2022</span></li>
+      <li><span class="deg"><span class="tags-ev"><a class="tag-ev" href="evidence/standard-1-01-structured-literacy-step-by-step.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Structured Literacy, Step by Step (opens in a new tab)" aria-label="Standard 1 evidence: Structured Literacy, Step by Step">1</a><a class="tag-ev" href="evidence/standard-1-02-five-lessons-on-camera.pdf" target="_blank" rel="noopener" style="--std:#006DA8" title="Standard 1 evidence: Five Lessons on Camera (opens in a new tab)" aria-label="Standard 1 evidence: Five Lessons on Camera">1</a></span>Teacher Training Program Certificate</span><span class="inst">Moreland University</span><span class="yr">2022</span></li>
       <li><span class="deg">Specialist in Learning and Cognitive Disabilities</span><span class="inst">Universidad del Norte</span><span class="yr">2004 – 2006</span></li>
       <li><span class="deg">Bachelor’s Degree in Psychology</span><span class="inst">Universidad del Norte</span><span class="yr">2003</span></li>
     </ul>
