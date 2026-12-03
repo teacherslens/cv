@@ -76,7 +76,8 @@ a:hover{text-decoration-thickness:2px}
 @media (max-width:40rem){
   .topbar .wrap{justify-content:space-between;gap:.6rem;overflow-x:auto;scrollbar-width:none}
   .topbar .wrap::-webkit-scrollbar{display:none}
-  .topbar a{font-size:.875rem}
+  .topbar a{font-size:.8rem}
+  .topbar .nav-profile{display:none}
 }
 @media (max-width:23.4rem){.topbar .wrap{gap:.45rem}.topbar a{font-size:.8rem}}
 
@@ -155,6 +156,18 @@ ul.bullets li::marker{color:var(--ring-stroke)}
   .job{grid-template-columns:1fr;gap:.35rem;padding:1.75rem 0}
 }
 
+/* evidence */
+.ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(18rem,1fr));gap:1.25rem;margin-top:2rem}
+.ev{display:flex;flex-direction:column;gap:.5rem;padding:1.2rem 1.35rem 1.15rem;border:1px solid var(--line);border-top:4px solid var(--std);border-radius:12px;background:var(--paper);color:var(--ink);text-decoration:none}
+.ev:hover{border-color:var(--ring-2);border-top-color:var(--std);text-decoration:none}
+.ev:hover .ev-title{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.ev-std{display:flex;align-items:center;gap:.55rem;font-size:.85rem;color:var(--muted)}
+.ev-num{display:inline-grid;place-items:center;flex:none;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--std);color:#fff;font-weight:600;font-size:.85rem;line-height:1}
+.ev-title{font-family:var(--serif);font-weight:600;font-size:1.25rem;line-height:1.25;color:var(--link)}
+.ev-desc{color:var(--muted);font-size:.95rem;line-height:1.55}
+.ev-meta{margin-top:auto;padding-top:.65rem;border-top:1px solid var(--line);font-size:.82rem;line-height:1.45;color:var(--muted)}
+.ev-note{color:var(--muted);font-size:.95rem;margin:1.75rem 0 0}
+@media (max-width:40rem){.ev-grid{grid-template-columns:1fr}}
 /* expertise and learning */
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.25rem 3rem}
 @media (max-width:48rem){.cols{grid-template-columns:1fr;gap:1.75rem}}
@@ -200,8 +213,9 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
 
 <nav class="topbar" aria-label="Sections">
   <div class="wrap">
-    <a href="#profile">Profile</a>
+    <a class="nav-profile" href="#profile">Profile</a>
     <a href="#experience">Experience</a>
+    <a href="#evidence">Evidence</a>
     <a href="#expertise">Expertise</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
@@ -362,6 +376,52 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
         </ul>
       </div>
     </article>
+  </div>
+</section>
+
+<section id="evidence">
+  <div class="wrap">
+    <h2>Evidence by standard</h2>
+    <p class="lede">My work, organized by the PTC Standards of Practice for International Teachers. Each document opens with what the work is, my role and what it shows. Student data is anonymized.</p>
+    <div class="ev-grid">
+      <a class="ev" href="evidence/standard-1-01-structured-literacy-step-by-step.pdf" style="--std:#006DA8">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">1</span>Standard 1 · Research-Based Practices</span>
+        <span class="ev-title">Structured Literacy, Step by Step</span>
+        <span class="ev-desc">Two lesson plans from my clinical practice: a multisensory Orton-Gillingham routine, with supports planned for three learner profiles.</span>
+        <span class="ev-meta">PDF, 3 pages · Also shows 5 Multilingualism, 8 Assessment Literacy</span>
+      </a>
+      <a class="ev" href="evidence/standard-1-02-five-lessons-on-camera.pdf" style="--std:#006DA8">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">1</span>Standard 1 · Research-Based Practices</span>
+        <span class="ev-title">Five Lessons on Camera</span>
+        <span class="ev-desc">Five recorded structured-literacy lessons, January to April 2022, with the moments to watch in each one by timestamp.</span>
+        <span class="ev-meta">PDF, 4 pages · Also shows 4 Professionalism, 8 Assessment Literacy</span>
+      </a>
+      <a class="ev" href="evidence/standard-2-01-from-shared-language-to-school-policy.pdf" style="--std:#A33E25">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">2</span>Standard 2 · Cultural Competence</span>
+        <span class="ev-title">From Shared Language to School Policy</span>
+        <span class="ev-desc">Four years on diversity and inclusion teams at two schools, from shared key terms to a redesigned Child Protection Policy.</span>
+        <span class="ev-meta">PDF, 2 pages · Also shows 4 Professionalism, 9 Reflection</span>
+      </a>
+      <a class="ev" href="evidence/standard-6-01-math-intervention.pdf" style="--std:#93690D">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">6</span>Standard 6 · Curriculum Development</span>
+        <span class="ev-title">Math Intervention</span>
+        <span class="ev-desc">A three-tier elementary math intervention plan built on Bridges and Zearn. Median MAP Math achievement in Grades 2–5 rose from the 64th to the 70th percentile.</span>
+        <span class="ev-meta">PDF, 4 pages · Also shows 1 Research-Based Practices, 5 Multilingualism, 7 Impact on Learning, 8 Assessment Literacy</span>
+      </a>
+      <a class="ev" href="evidence/standard-7-01-the-win-block.pdf" style="--std:#1E6626">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">7</span>Standard 7 · Impact on Learning</span>
+        <span class="ev-title">The WIN Block</span>
+        <span class="ev-desc">A schoolwide intervention block. In 2025–26, 72% of Grade 4 students (60 of 83) met their reading growth goal.</span>
+        <span class="ev-meta">PDF, 4 pages · Also shows 4 Professionalism, 6 Curriculum Development, 8 Assessment Literacy</span>
+      </a>
+      <a class="ev" href="evidence/standard-9-01-learning-that-changed-my-practice.pdf" style="--std:#5D402D">
+        <span class="ev-std"><span class="ev-num" aria-hidden="true">9</span>Standard 9 · Reflection</span>
+        <span class="ev-title">Learning That Changed My Practice</span>
+        <span class="ev-desc">Twenty years of professional learning in six strands, where each one shows up in my teaching, and my philosophy of education.</span>
+        <span class="ev-meta">PDF, 3 pages · Also shows 1 Research-Based Practices, 2 Cultural Competence, 4 Professionalism</span>
+      </a>
+    </div>
+    <p class="ev-note">The recorded lessons, original presentations and student work samples are available on request.</p>
   </div>
 </section>
 
