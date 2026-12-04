@@ -102,6 +102,8 @@ h1{
 }
 .btn:hover{text-decoration:none;background:var(--link)}
 .btn svg{width:1.1em;height:1.1em;flex:none}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
 .meta-item{display:inline-flex;align-items:center;gap:.45rem;color:var(--muted)}
 .meta-item svg{width:1.05em;height:1.05em;flex:none;color:var(--ring-stroke)}
 @media (max-width:40rem){
@@ -202,6 +204,8 @@ h3 .tags-ev{vertical-align:.2em}
 .contact p{max-width:38rem;color:color-mix(in srgb,var(--paper) 82%,transparent)}
 .contact .btn{background:var(--sun);color:var(--sun-ink);margin-top:.75rem}
 .contact .btn:hover{background:var(--paper);color:var(--ink)}
+.contact .btn.ghost{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1.5px var(--paper);margin-left:.6rem}
+.contact .btn.ghost:hover{background:var(--paper);color:var(--ink)}
 .contact .refs{margin-top:2rem;font-size:.95rem}
 footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
 
@@ -243,6 +247,10 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
       <a class="btn" href="mailto:serpamj@gmail.com">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         Email Maria
+      </a>
+      <a class="btn ghost" href="maria-serpa-cv.pdf" target="_blank" rel="noopener" title="Download CV, PDF (opens in a new tab)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+        Download CV (PDF)
       </a>
       <span class="meta-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -555,6 +563,10 @@ footer{padding:1.5rem 0 2rem;color:var(--muted);font-size:.9rem}
     <a class="btn" href="mailto:serpamj@gmail.com">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
       Email Maria
+    </a>
+    <a class="btn ghost" href="maria-serpa-cv.pdf" target="_blank" rel="noopener" title="Download CV, PDF (opens in a new tab)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+      Download CV (PDF)
     </a>
     <p class="refs">References from the International School of Panama and Colegio Nueva Granada are available on request.</p>
   </div>
