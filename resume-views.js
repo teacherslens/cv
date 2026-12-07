@@ -59,6 +59,7 @@
     teachersLens:    { n: 4, id: '1ALvXL_jy_uKgEvQ9pATVwpReJCnFw8PB', title: "The Teacher's Lens" },
     cityClassroom:   { n: 4, id: '1Ef59aVnE7UNjGxI0clGyJgUslvA8YpyF', title: 'The City as Classroom' },
     courtPlaza:      { n: 2, id: '1cufr0ce_-GGbrBklfy2PYJZqT87uuHe1', title: 'From the Court to the Plaza' },
+    mangroves:       { n: 2, id: '1qbjhaaTeqhiDD7x1-rInxNW-wbuIlxGM', title: 'Mangroves and Confluence' },
   };
   const LONG_TAGS = [
     { sel: '.role li', text: 'Designed the full curriculum, scope, and sequence', ev: ['courtPlaza', 'hobbit'] },
@@ -70,7 +71,7 @@
     { sel: '.role .sub', text: 'Global Learning Studio', ev: ['studio'] },
     { sel: '.role h3', text: 'Fourth Grade Teacher', ev: ['letters'] },
     { sel: '.role h3', text: 'Tech Innovation Project Coordinator', ev: ['cityClassroom'] },
-    { sel: '.role h3', text: 'Experiential Learning Coordinator', ev: ['firstSixWeeks', 'classInMotion'] },
+    { sel: '.role h3', text: 'Experiential Learning Coordinator', ev: ['mangroves', 'firstSixWeeks', 'classInMotion'] },
     { sel: '#media h4', text: 'Class Blogs', ev: ['classInMotion', 'letters'] },
     { sel: '#media h4', text: 'First Six Weeks of School', ev: ['firstSixWeeks'] },
     { sel: '#media h4', text: 'Journeys in Podcasting', ev: ['podcasting'] },
@@ -105,7 +106,7 @@
     'Professional Development Facilitation':      ['studio', 'podcasting'],
   };
   const IN_PROGRESS_HTML =
-    '<strong>In progress</strong> — IB Certificate in Leadership Practice, Western University (to March 2027) · ' +
+    '<strong>In progress</strong> — <span class="rv-ib-ev"></span>IB Certificate in Leadership Practice, Western University (to March 2027) · ' +
     '<a href="https://teacherslens.github.io/minimal-viable-classroom/index.html#model">Minimal Viable Classroom</a>' +
     '<br>Leading Recruitment in International Schools, The Principals\' Training Center for International School Leadership ' +
     '(September–November 2026); half credit toward the PTC Certificate in International School Leadership · ' +
@@ -336,7 +337,11 @@
       chip.replaceWith(box);
     });
     const prog = [...document.querySelectorAll('.rv-long-part .prose p')].find(p => /^\s*In progress/.test(p.textContent));
-    if (prog) prog.innerHTML = IN_PROGRESS_HTML;
+    if (prog) {
+      prog.innerHTML = IN_PROGRESS_HTML;
+      const slot = prog.querySelector('.rv-ib-ev');
+      if (slot) slot.replaceWith(evTag('mangroves'));  // the IB certificate's forum post on international mindedness
+    }
     const jip = [...document.querySelectorAll('.rv-long-part .role .org')].find(p => p.textContent.startsWith('Journeys in Podcasting') && !p.querySelector('a'));
     if (jip) jip.innerHTML = jip.innerHTML.replace('Journeys in Podcasting', `<a href="${SPOTIFY}">Journeys in Podcasting</a>`);
 
