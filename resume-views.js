@@ -60,6 +60,7 @@
     cityClassroom:   { n: 4, id: '1Ef59aVnE7UNjGxI0clGyJgUslvA8YpyF', title: 'The City as Classroom' },
     courtPlaza:      { n: 2, id: '1cufr0ce_-GGbrBklfy2PYJZqT87uuHe1', title: 'From the Court to the Plaza' },
     mangroves:       { n: 2, id: '1qbjhaaTeqhiDD7x1-rInxNW-wbuIlxGM', title: 'Mangroves and Confluence' },
+    interviews:      { n: 4, id: '1hKOoT2idK9qGae9i0p87UGTbFhKnHSGs', title: 'The Interview as a Learning Event' },
   };
   const LONG_TAGS = [
     { sel: '.role li', text: 'Designed the full curriculum, scope, and sequence', ev: ['courtPlaza', 'hobbit'] },
@@ -72,6 +73,7 @@
     { sel: '.role h3', text: 'Fourth Grade Teacher', ev: ['letters'] },
     { sel: '.role h3', text: 'Tech Innovation Project Coordinator', ev: ['cityClassroom'] },
     { sel: '.role h3', text: 'Experiential Learning Coordinator', ev: ['mangroves', 'firstSixWeeks', 'classInMotion'] },
+    { sel: '.role h3', text: 'Library Media Literacy Teacher', ev: ['interviews'] },
     { sel: '#media h4', text: 'Class Blogs', ev: ['classInMotion', 'letters'] },
     { sel: '#media h4', text: 'First Six Weeks of School', ev: ['firstSixWeeks'] },
     { sel: '#media h4', text: 'Journeys in Podcasting', ev: ['podcasting'] },
@@ -90,7 +92,7 @@
     'Interdisciplinary Curriculum Design':        ['courtPlaza', 'hobbit', 'cityClassroom', 'teachersLens'],
     'Differentiated Instruction':                 ['wordsTheirWay', 'readingToolkit'],
     'English Language Learner Support':           ['translanguaging', 'readingToolkit'],
-    'Inquiry-Based Learning':                     ['cityClassroom', 'courtPlaza', 'teachersLens'],
+    'Inquiry-Based Learning':                     ['cityClassroom', 'courtPlaza', 'teachersLens', 'interviews'],
     'Translanguaging':                            ['translanguaging'],
     'Pre-Service Teacher Mentoring & Assessment': ['observation'],
     'Media Literacy':                             ['classInMotion', 'teachersLens', 'courtPlaza'],
@@ -100,7 +102,7 @@
     'Learning Space Design':                      ['studio'],
     'Reggio Emilia–Inspired Documentation':       ['firstSixWeeks', 'teachersLens'],
     'Active Learning Spaces':                     ['studio'],
-    'Student Voice':                              ['readingCulture', 'letters', 'courtPlaza'],
+    'Student Voice':                              ['readingCulture', 'letters', 'courtPlaza', 'interviews'],
     'Family Communication':                       ['classInMotion', 'letters'],
     'Restorative Practices':                      ['letters'],
     'Professional Development Facilitation':      ['studio', 'podcasting'],
