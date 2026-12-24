@@ -61,9 +61,10 @@
     courtPlaza:      { n: 2, id: '1cufr0ce_-GGbrBklfy2PYJZqT87uuHe1', title: 'From the Court to the Plaza' },
     mangroves:       { n: 2, id: '1qbjhaaTeqhiDD7x1-rInxNW-wbuIlxGM', title: 'Mangroves and Confluence' },
     interviews:      { n: 4, id: '1hKOoT2idK9qGae9i0p87UGTbFhKnHSGs', title: 'The Interview as a Learning Event' },
+    river:           { n: 4, id: '1iIFpeByqyz19mGaM2_kVGJUelEk-WVQF', title: 'From the River to the Research Paper' },
   };
   const LONG_TAGS = [
-    { sel: '.role li', text: 'Designed the full curriculum, scope, and sequence', ev: ['courtPlaza', 'hobbit'] },
+    { sel: '.role li', text: 'Designed the full curriculum, scope, and sequence', ev: ['courtPlaza', 'river', 'hobbit'] },
     { sel: '.role li', text: 'Moved every continuously enrolled middle school student', ev: ['readingCulture'] },
     { sel: '.role li', text: 'Mentor teacher and assessor for a Moreland University', ev: ['observation'] },
     { sel: '.role li', text: 'AI-supported translanguaging method', ev: ['translanguaging', 'readingToolkit'] },
@@ -84,19 +85,19 @@
   // Each listed artifact gets its numbered tag; the chip's label opens the first one.
   // Checked against the artifact PDFs' text on 26 Nov 2026. Chips with no artifact yet stay plain.
   const SKILL_EV = {
-    'Literacy Intervention':                      ['readingToolkit', 'wordsTheirWay'],
+    'Literacy Intervention':                      ['readingToolkit', 'wordsTheirWay', 'river'],
     'Balanced Literacy':                          ['readingCulture'],
-    'Writers Workshop':                           ['translanguaging', 'hobbit'],
+    'Writers Workshop':                           ['translanguaging', 'hobbit', 'river'],
     'Socratic Seminar':                           ['letters', 'teachersLens'],
     'Project-Based Learning':                     ['cityClassroom', 'teachersLens'],
-    'Interdisciplinary Curriculum Design':        ['courtPlaza', 'hobbit', 'cityClassroom', 'teachersLens'],
+    'Interdisciplinary Curriculum Design':        ['courtPlaza', 'hobbit', 'cityClassroom', 'teachersLens', 'river'],
     'Differentiated Instruction':                 ['wordsTheirWay', 'readingToolkit'],
     'English Language Learner Support':           ['translanguaging', 'readingToolkit'],
-    'Inquiry-Based Learning':                     ['cityClassroom', 'courtPlaza', 'teachersLens', 'interviews'],
+    'Inquiry-Based Learning':                     ['cityClassroom', 'courtPlaza', 'teachersLens', 'interviews', 'river'],
     'Translanguaging':                            ['translanguaging'],
     'Pre-Service Teacher Mentoring & Assessment': ['observation'],
     'Media Literacy':                             ['classInMotion', 'teachersLens', 'courtPlaza'],
-    'AI in Education':                            ['readingToolkit', 'hobbit', 'translanguaging'],
+    'AI in Education':                            ['readingToolkit', 'hobbit', 'translanguaging', 'river'],
     'Documentary Production':                     ['firstSixWeeks'],
     'Podcast Production':                         ['podcasting'],
     'Learning Space Design':                      ['studio'],
