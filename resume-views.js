@@ -115,6 +115,7 @@
     '(September–November 2026); half credit toward the PTC Certificate in International School Leadership · ' +
     '<a href="https://teacherslens.github.io/meridian-dashboard/#planning">Meridian recruitment dashboard</a>';
   const SPOTIFY = 'https://open.spotify.com/show/0mg3PyAMUUHO6HxHD4oJKJ';
+  const ISABM = 'https://teacherslens.github.io/isabm/index.html';  // 2004–05 motorcycle expedition site (a plain link, not a portfolio artifact)
   const TAGLINE = 'Educator, leader, wicked problem solver';
 
   /* ---------------- styles ---------------- */
@@ -347,6 +348,8 @@
     }
     const jip = [...document.querySelectorAll('.rv-long-part .role .org')].find(p => p.textContent.startsWith('Journeys in Podcasting') && !p.querySelector('a'));
     if (jip) jip.innerHTML = jip.innerHTML.replace('Journeys in Podcasting', `<a href="${SPOTIFY}">Journeys in Podcasting</a>`);
+    const moto = [...document.querySelectorAll('.rv-long-part .role li')].find(li => li.textContent.includes('live travel website') && !li.querySelector('a'));
+    if (moto) moto.innerHTML = moto.innerHTML.replace('live travel website', `<a href="${ISABM}">live travel website</a>`);
 
     // every web link and PDF opens in a new tab
     document.querySelectorAll('a[href]').forEach(a => {
